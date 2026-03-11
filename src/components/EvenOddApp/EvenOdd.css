@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #e9d011;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.CountContainer {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto";
+}
+
+.countCard {
+  color: #0f172a;
+  background: linear-gradient(to right, #09e76d, #9728ca);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.count {
+  font-size: 48px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-family: sans-serif;
+}
+
+.button {
+  background-color: gold;
+  color: #0f172a solid;
+  border: 2px solid #09e76d;
+  padding: 10px 20px;
+  font-size: 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 20px;
+  padding: 10px 20px;
+}
+
+.note {
+  color: #000f17;
+  font-size: 19px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
