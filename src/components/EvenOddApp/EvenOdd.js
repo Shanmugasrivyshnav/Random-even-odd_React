@@ -8,7 +8,7 @@ class EvenOdd extends Component {
   };
 
   onIncrement = () => {
-    const randomNumber = Math.round(Math.random() * 101);
+    const randomNumber = Math.round(Math.floor(Math.random()) * 100);
 
     this.setState((prevState) => ({
       count: prevState.count + randomNumber,
